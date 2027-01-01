@@ -27,15 +27,9 @@ Summer 2027 judicial internships, public interest and in-house legal internships
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
-Most are for law students and a few take undergraduates; read each posting for who can apply.
-
-**33 open postings from 19 employers on our board**.
-
-**Employers with the most open roles:** US District Court, District of Columbia (5), ACLU (3), Morrison Foerster (3), Robinhood (3), Brennan Center for Justice (2), Democratic National Committee (2). 14 postings state pay and 16 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships-dc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+Most are for law students and a few take undergraduates; read each posting for who can apply.
 
 ## More closing dates
 
@@ -87,6 +81,14 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [McKool Smith](https://www.bellavego.com/firms/mckool-smith/1l-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.firm) | [1L Summer Associate - D.C.](https://www.bellavego.com/jobs/mckool-smith-1l-summer-associate-d-c-ade1c68?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.role) | Washington, DC | 1L | $235K | Oct 1 | [Apply](https://www.bellavego.com/jobs/mckool-smith-1l-summer-associate-d-c-ade1c68?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.apply) |
 | [Democratic National Committee](https://www.bellavego.com/firms/democratic-national-committee/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.firm) | [Summer 2027 DNC Civic Engagement and Voter Protection Legal Internship](https://www.bellavego.com/jobs/democratic-national-committee-summer-2027-dnc-civic-engagement-and-voter-protection-legal-internship-8d01688?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.role) · **closes Jan 8** | Washington, DC | Summer 2027 | $3.7K | Sep 28 | [Apply](https://www.bellavego.com/jobs/democratic-national-committee-summer-2027-dnc-civic-engagement-and-voter-protection-legal-internship-8d01688?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.apply) |
 | [Democratic National Committee](https://www.bellavego.com/firms/democratic-national-committee/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.firm) | [Summer 2027 DNC Legal Internship](https://www.bellavego.com/jobs/democratic-national-committee-summer-2027-dnc-legal-internship-82a976b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.role) · **closes Jan 8** | Washington, DC | Summer 2027 | $3.7K | Sep 28 | [Apply](https://www.bellavego.com/jobs/democratic-national-committee-summer-2027-dnc-legal-internship-82a976b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.apply) |
+
+## This list in numbers
+
+**33 open postings from 19 employers on our board**.
+
+**Employers with the most open roles:** US District Court, District of Columbia (5), ACLU (3), Morrison Foerster (3), Robinhood (3), Brennan Center for Justice (2), Democratic National Committee (2). 14 postings state pay and 16 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships-dc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
