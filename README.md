@@ -2,18 +2,9 @@
 
 Summer 2027 judicial internships, public interest and in-house legal internships and 1L summer associate programs in Washington, DC.
 
-**33 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-search).
+**33 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-account).** Free account with Google, no card. You need it to apply.
-
-**Closing in the next 31 days (8 jobs)**
-
-- **Jan 8** · [Summer 2027 DNC Civic Engagement and Voter Protection Legal Internship](https://www.bellavego.com/jobs/democratic-national-committee-summer-2027-dnc-civic-engagement-and-voter-protection-legal-internship-8d01688?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-closing) · Democratic National Committee · Washington, DC · $3.7K yearly rate · [1 more at Democratic National Committee](https://www.bellavego.com/firms/democratic-national-committee/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.closing-more)
-- **Jan 15** · [Summer Judicial Intern, Judge Mehta](https://www.bellavego.com/jobs/us-district-court-district-of-columbia-summer-judicial-intern-judge-mehta-09b4501?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-closing) · US District Court, District of Columbia · Washington, DC
-- **Jan 19** · [Legal Internship (2027)](https://www.bellavego.com/jobs/campaign-legal-center-legal-internship-2027-2be0d26?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-closing) · Campaign Legal Center · Washington, DC · $38K yearly rate
-- **Jan 21** · [Summer 2027 Education & Workplace Justice Intern (Law Student)](https://www.bellavego.com/jobs/national-womens-law-center-summer-2027-education-workplace-justice-intern-law-student-08928ed?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-closing) · National Womens Law Center · Washington, DC · $38K yearly rate
-- **Jan 29** · [1L IP Litigation Summer Program 2027](https://www.bellavego.com/jobs/cooley-1l-ip-litigation-summer-program-2027-75eaa81?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-closing) · Cooley · Washington, DC
-- [More closing dates](#more-closing-dates)
 
 **Newest free jobs**
 
@@ -22,6 +13,15 @@ Summer 2027 judicial internships, public interest and in-house legal internships
 - [Summer 2027 Judicial Intern, Judge Lerner](https://www.bellavego.com/jobs/us-court-of-federal-claims-summer-2027-judicial-intern-judge-lerner-146cb53?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-free) · US Court of Federal Claims · Washington, DC · posted Dec 26
 - [Clerkship Program](https://www.bellavego.com/jobs/national-taxpayers-union-foundation-clerkship-program-de06bb3?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-free) · National Taxpayers Union Foundation · Washington, DC · $52K yearly rate · posted Dec 26
 - [Summer 2027 Office of the General Counsel Legal Internship](https://www.bellavego.com/jobs/brennan-center-for-justice-summer-2027-office-of-the-general-counsel-legal-internship-d6c9243?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-free) · Brennan Center for Justice · Washington, DC · posted Dec 11
+
+**Closing in the next 31 days (10 jobs)**
+
+- **Jan 8** · [Summer 2027 DNC Civic Engagement and Voter Protection Legal Internship](https://www.bellavego.com/jobs/democratic-national-committee-summer-2027-dnc-civic-engagement-and-voter-protection-legal-internship-8d01688?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-closing) · Democratic National Committee · Washington, DC · $3.7K yearly rate · [1 more at Democratic National Committee](https://www.bellavego.com/firms/democratic-national-committee/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.closing-more)
+- **Jan 15** · [Summer Judicial Intern, Judge Mehta](https://www.bellavego.com/jobs/us-district-court-district-of-columbia-summer-judicial-intern-judge-mehta-09b4501?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-closing) · US District Court, District of Columbia · Washington, DC
+- **Jan 19** · [Legal Internship (2027)](https://www.bellavego.com/jobs/campaign-legal-center-legal-internship-2027-2be0d26?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-closing) · Campaign Legal Center · Washington, DC · $38K yearly rate
+- **Jan 21** · [Summer 2027 Education & Workplace Justice Intern (Law Student)](https://www.bellavego.com/jobs/national-womens-law-center-summer-2027-education-workplace-justice-intern-law-student-08928ed?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-closing) · National Womens Law Center · Washington, DC · $38K yearly rate
+- **Jan 29** · [1L IP Litigation Summer Program 2027](https://www.bellavego.com/jobs/cooley-1l-ip-litigation-summer-program-2027-75eaa81?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-closing) · Cooley · Washington, DC
+- [More closing dates](#more-closing-dates)
 
 **Closest lists:** [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer 2027 Legal Internships in New York City](https://github.com/bellavego/summer-2027-legal-internships-nyc)
 
