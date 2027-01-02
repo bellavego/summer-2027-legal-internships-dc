@@ -95,6 +95,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## Free tools
 
+- [1L summer pay](https://www.bellavego.com/summer-associate-pay?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.1l-pay#1l): what open 1L postings pay, employer by employer.
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.sheet)).
 - [Finance internship tracker](https://github.com/bellavego/finance-internship-tracker): a spreadsheet for Excel and Google Sheets with the open programs filled in.
 - [Internship deadlines calendar](https://github.com/bellavego/finance-internship-deadlines-calendar): closing dates for Google, Apple or Outlook.
