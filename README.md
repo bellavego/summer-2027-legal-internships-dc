@@ -2,7 +2,7 @@
 
 Summer 2027 judicial internships, public interest and in-house legal internships and 1L summer associate programs in Washington, DC.
 
-**30 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-search).
+**30 jobs free to read.** Updated January 2, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -23,7 +23,7 @@ Summer 2027 judicial internships, public interest and in-house legal internships
 - **Jan 29** · [1L IP Litigation Summer Program 2027](https://www.bellavego.com/jobs/cooley-1l-ip-litigation-summer-program-2027-75eaa81?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.top-closing) · Cooley · Washington, DC
 - [More closing dates](#more-closing-dates)
 
-**Closest lists:** [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer 2027 Legal Internships in New York City](https://github.com/bellavego/summer-2027-legal-internships-nyc)
+**Closest lists:** [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer 2027 Legal Internships in New York City](https://github.com/bellavego/summer-2027-legal-internships-nyc) · [Interview questions and recruiting timeline](https://github.com/bellavego/law-interview-questions)
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
@@ -98,6 +98,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 - [1L summer pay](https://www.bellavego.com/summer-associate-pay?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.1l-pay#1l): what open 1L postings pay, employer by employer.
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.sheet)).
 - [Finance internship tracker](https://github.com/bellavego/finance-internship-tracker): a spreadsheet for Excel and Google Sheets with the open programs filled in.
+- [Law interview questions and 1L and 2L recruiting timeline](https://github.com/bellavego/law-interview-questions): worked answers, dates and email templates.
 - [Internship deadlines calendar](https://github.com/bellavego/finance-internship-deadlines-calendar): closing dates for Google, Apple or Outlook.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-dc&utm_content=summer-2027-legal-internships-dc.answers).
